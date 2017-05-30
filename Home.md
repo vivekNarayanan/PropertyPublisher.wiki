@@ -43,7 +43,7 @@ If the Client application is developed using Spring. Follow the below Steps to a
   @SetProperty(property = "productName")
 	private String productName;
   
- # Client Configuration
+ ##  Client Configuration
 1. Perform the below configurations so that the client application can communicate to the server which is publishing the properties.
 2. Create a FAT Jar with PropertyReceiver Project.
 3. Add it in the client applicaiton. 
