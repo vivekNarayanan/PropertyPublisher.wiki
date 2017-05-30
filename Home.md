@@ -1,6 +1,6 @@
 # Summary
 
-Managing Properties and configuration of an application has become a tedious task with the increasing number of implementations on load balancers enabled environment.
+Managing Properties and configuration of an application has become a tedious task with the increasing number of implementations on load balances enabled environment.
 
 Making a change in configuration becomes a nightmare, because each server in the environment has to be brought down.
 
@@ -16,14 +16,14 @@ Encrypting the properties file as soon as the properties are published.
 Authorization based properties publishing.
 
 # How to use?
-# Server 
+## Server 
 1. Download the PropertiesSender.
 2. Execute the Main Class
 3. This will start publishing the property file in http.
 
-# Client
-If the Client application is developed using Spring. Follow the below Steps to assing value to the variables thats created.
-1. Create Objects to the classes (Either by componet scan or by defining beans in the application context).
+## Client
+If the Client application is developed using Spring. Follow the below Steps to assign value to the variables that's created.
+1. Create Objects to the classes (Either by component scan or by defining beans in the application context).
 2. Create a Bean for propertyScanProcessor and Pass all the objects / Beans as parameters to the constructor of the bean as below.
 `
 <bean id="propertyScanProcessor" class="com.properties.receiver.processor.PropertyScanProcessor">
@@ -46,8 +46,8 @@ If the Client application is developed using Spring. Follow the below Steps to a
  ##  Client Configuration
 1. Perform the below configurations so that the client application can communicate to the server which is publishing the properties.
 2. Create a FAT Jar with PropertyReceiver Project.
-3. Add it in the client applicaiton. 
-4. By default the Client applicaiton will be configured to search for Server using the below configuration. This can be modified as needed by end user. This can be done by modifying the same in propertyContext.properties file in PropertyReceiver.
+3. Add it in the client application. 
+4. By default the Client application will be configured to search for Server using the below configuration. This can be modified as needed by end user. This can be done by modifying the same in propertyContext.properties file in PropertyReceiver.
 publishPort=7777
 publishPacketSize=65536
 propertiesFileTopublish = Test.properties
