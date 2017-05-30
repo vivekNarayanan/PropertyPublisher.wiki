@@ -26,16 +26,16 @@ If the Client application is developed using Spring. Follow the below Steps to a
 1. Create Objects to the classes (Either by component scan or by defining beans in the application context).
 2. Create a Bean for propertyScanProcessor and Pass all the objects / Beans as parameters to the constructor of the bean as below.
 `
-<bean id="propertyScanProcessor" class="com.properties.receiver.processor.PropertyScanProcessor">
-		<constructor-arg>
-			<list>
-				<ref bean="xslController" />
-				<ref bean="fileSystemStorageService" />
-				<!-- <value>com.demo.srcpkg</value> -->
-				<!-- <value>com.demo.destpkg</value> -->
-			</list>
-		</constructor-arg>
-	</bean>
+       `<bean id="propertyScanProcessor" class="com.properties.receiver.processor.PropertyScanProcessor">`
+		`<constructor-arg>`
+			`<list>`
+				`<ref bean="xslController" />`
+				`<ref bean="fileSystemStorageService" />`
+				`<!-- <value>com.demo.srcpkg</value> -->`
+				`<!-- <value>com.demo.destpkg</value> -->`
+			`</list>`
+		`</constructor-arg>`
+	`</bean>`
   `
 3. Annotate the Class with @PropertyScan so that the Processor can scan the class for variables.
 4. Define Variables as mentioned below
